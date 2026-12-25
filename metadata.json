@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap Campus",
+  "description": "Peer skill exchange platform for University of Muscat students to teach, learn, schedule study sessions, and earn campus points without payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
